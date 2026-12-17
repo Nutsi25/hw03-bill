@@ -10,3 +10,4 @@ Even number of friends: false
 Can pay: false
 NaN
 ```
+
